@@ -1,0 +1,178 @@
+﻿<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1.0">
+<title>КВАРТИРА 17 — Ремонт под ключ в Йошкар-Оле</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Segoe UI,Arial,sans-serif;background:#FAF9F6;color:#1C1917;line-height:1.5}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;border:none;font-family:inherit}
+.c{max-width:1160px;margin:0 auto;padding:0 20px}
+header{background:#fff;border-bottom:1px solid #E5E1D8;position:sticky;top:0;z-index:10}
+.nav{display:flex;justify-content:space-between;align-items:center;height:74px}
+.logo{display:flex;align-items:center;gap:10px;font-weight:800;font-size:18px}
+.box{width:38px;height:38px;background:#1C1917;color:#fff;border-radius:10px;display:flex;align-items:center;justify-content:center}
+.links{display:flex;gap:22px;font-size:14px;font-weight:600;color:#57534E}
+.btn{padding:13px 22px;border-radius:12px;font-weight:700;font-size:14px;display:inline-block;transition:.2s}
+.b-brand{background:#C25934;color:#fff}
+.b-brand:hover{background:#A84725}
+.b-dark{background:#1C1917;color:#fff}
+.b-dark:hover{background:#C25934}
+.b-out{background:#fff;border:1px solid #D6D3D1}
+.hero{padding:56px 0;display:grid;grid-template-columns:1.2fr 1fr;gap:36px;align-items:center}
+h1{font-size:42px;line-height:1.15;margin:14px 0}
+h1 span{color:#C25934}
+.card-hero{background:linear-gradient(135deg,#292524,#C25934);color:#fff;border-radius:24px;padding:44px;min-height:360px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:0 20px 40px rgba(0,0,0,.15)}
+section{padding:70px 0}
+.w{background:#fff;border-top:1px solid #E5E1D8;border-bottom:1px solid #E5E1D8}
+.g3{display:grid;grid-template-columns:repeat(3,1fr);gap:20px;margin-top:30px}
+.calc{background:#FAF9F6;border:1px solid #E5E1D8;border-radius:24px;padding:30px;display:grid;grid-template-columns:1.3fr .9fr;gap:28px;margin-top:28px}
+.ch{background:#fff;border:2px solid #E5E1D8;padding:12px;border-radius:12px;text-align:center;font-weight:700}
+.ch.act{border-color:#C25934;background:#FDF4F0}
+.res{background:#1C1917;color:#fff;border-radius:18px;padding:26px}
+.inp{width:100%;padding:12px;border-radius:10px;border:1px solid #44403C;background:#292524;color:#fff;margin:12px 0}
+.inp-l{width:100%;padding:12px;border-radius:10px;border:1px solid #D6D3D1;background:#fff;margin-bottom:12px}
+.card{background:#fff;border:1px solid #E5E1D8;border-radius:20px;padding:24px;display:flex;flex-direction:column;justify-content:space-between}
+.card.dk{background:#1C1917;color:#fff}
+.modal{position:fixed;inset:0;background:rgba(0,0,0,.65);display:none;align-items:center;justify-content:center;padding:20px;z-index:50}
+.modal.open{display:flex}
+.mbox{background:#fff;border-radius:20px;max-width:440px;width:100%;padding:28px;position:relative}
+.toast{position:fixed;bottom:20px;right:20px;background:#1C1917;color:#fff;padding:14px 20px;border-radius:12px;display:none;z-index:99}
+.toast.show{display:block}
+@media(max-width:850px){.hero,.calc,.g3{grid-template-columns:1fr}.links{display:none}h1{font-size:30px}}
+</style>
+</head>
+<body>
+<header><div class="c nav"><a href="#" class="logo"><div class="box">17</div><span>КВАРТИРА 17</span></a><div class="links"><a href="#calc">Калькулятор</a><a href="#tariffs">Тарифы</a><a href="#port">Портфолио</a><a href="#cont">Контакты</a></div><button type="button" onclick="opM(this)" data-t="Заказ звонка" class="btn b-dark">Заказать звонок</button></div></header>
+<div class="c hero">
+<div><span style="background:#fff;border:1px solid #E5E1D8;padding:6px 14px;border-radius:99px;font-size:13px;font-weight:600">★ 4.6 на Яндекс Картах • Йошкар-Ола</span><h1>Строительство каркасных домов и <span>ремонт под ключ</span> в Йошкар-Оле</h1>
+<p style="color:#57534E;margin-bottom:24px">Квартиры, коммерческие помещения, каркасные дома и дизайн-проекты от 400 ₽/м². Работаем по договору с 2013 года — поэтапная оплата и гарантия до 3 лет.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a href="#calc" class="btn b-brand">Рассчитать стоимость</a><a href="#tariffs" class="btn b-out">Все 6 услуг студии</a></div>
+<div style="margin-top:24px;background:#FDF4F0;border:1px solid #F5D0C5;padding:14px 18px;border-radius:14px;display:flex;align-items:center;justify-content:space-between;gap:12px">
+<div><strong style="color:#C25934;font-size:14px">🔥 Акция: Подробная смета за 1 ₽</strong> <span style="text-decoration:line-through;color:#A8A29E;font-size:13px">3 000 ₽</span><div style="font-size:12px;color:#57534E">Выезд замерщика в Йошкар-Оле и точный расчёт материалов</div></div>
+<button type="button" onclick="opM(this)" data-t="Акция: Подробная смета за 1 ₽" class="btn b-brand" style="padding:10px 16px;font-size:13px;white-space:nowrap">Забрать за 1 ₽</button>
+</div>
+</div>
+<div class="card-hero" style="padding:0;overflow:hidden;position:relative;background:#E7E5E4;box-shadow:0 24px 48px rgba(28,25,23,.14)">
+<img src="hero.jpg" onerror="this.onerror=null;this.src='https://pexels.com'" style="width:100%;height:100%;object-fit:contain;background:#fff;display:block">
+<div style="position:absolute;bottom:18px;left:18px;right:18px;background:rgba(255,255,255,.95);color:#1C1917;padding:16px 20px;border-radius:16px;box-shadow:0 8px 24px rgba(0,0,0,.12)">
+<strong style="display:block;font-size:14px">📐 Бесплатный выезд сметчика</strong>
+<span style="font-size:12px;color:#57534E">Лазерный замер в Йошкар-Оле и расчёт сметы за 24 часа</span>
+</div>
+</div>
+</div>
+</div>
+</div>
+
+<section id="calc" class="w"><div class="c">
+<span style="color:#C25934;font-weight:800;font-size:12px">КАЛЬКУЛЯТОР</span><h2>Рассчитайте стоимость ремонта</h2>
+<div class="calc">
+<div>
+<p style="font-weight:700;margin-bottom:8px">1. Тип объекта</p>
+<div style="display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-bottom:20px" id="pg">
+<button type="button" data-m="1" data-t="flat" onclick="sp(this)" class="ch act">Новостройка</button>
+<button type="button" data-m="1.1" data-t="flat" onclick="sp(this)" class="ch">Вторичка</button>
+<button type="button" data-m="1.25" data-t="house" onclick="sp(this)" class="ch">Каркасный дом</button>
+<button type="button" data-m="1" data-t="comm" onclick="sp(this)" class="ch">Коммерция</button>
+</div>
+<p style="font-weight:700;margin-bottom:8px">2. Вид работ</p>
+<div class="g3" style="margin-top:0;margin-bottom:20px" id="rg">
+<button type="button" data-r="5500" onclick="sr(this)" class="ch">Типовой ремонт</button>
+<button type="button" data-r="11000" onclick="sr(this)" class="ch act">Ремонт под ключ</button>
+<button type="button" data-r="16500" onclick="sr(this)" class="ch">Дизайнерский</button>
+</div>
+<div style="display:flex;justify-content:space-between;font-weight:700"><span>3. Площадь помещения</span><span><b id="av">45</b> м²</span></div>
+<input id="ar" type="range" min="20" max="200" value="45" oninput="clc()" style="width:100%;accent-color:#C25934;margin:10px 0 18px">
+<label style="display:flex;justify-content:space-between;background:#fff;padding:12px;border-radius:10px;border:1px solid #E5E1D8;font-weight:700;font-size:14px;cursor:pointer"><span>Нужен дизайн-проект (+400 ₽/м²)</span><input id="ds" type="checkbox" onchange="clc()" style="width:18px;height:18px;accent-color:#C25934"></label>
+</div>
+<div class="res"><span style="font-size:12px;color:#A8A29E">ОРИЕНТИРОВОЧНАЯ СТОИМОСТЬ</span><div id="tp" style="font-size:34px;font-weight:800;margin:8px 0">495 000 ₽</div><div style="font-size:13px;color:#D6D3D1;margin-bottom:16px">Срок: <b id="ed">~ 35 дней</b></div><form onsubmit="sf(event,0)"><input type="tel" required placeholder="+7 (___) ___-__-__" class="inp"><button type="submit" class="btn b-brand" style="width:100%">Получить точную смету</button></form></div>
+</div>
+</div></section>
+<section id="tariffs"><div class="c">
+<span style="color:#C25934;font-weight:800;font-size:12px">УСЛУГИ СТУДИИ «КВАРТИРА 17»</span><h2>Все направления работы в Йошкар-Оле</h2>
+<p style="color:#57534E;font-size:15px">Выберите нужное направление — подготовим подробную смету и проконсультируем по срокам.</p>
+<div class="g3">
+<div class="card"><div><span style="background:#FDF4F0;color:#C25934;font-size:11px;font-weight:800;padding:4px 10px;border-radius:99px">СТРОИТЕЛЬСТВО ДОМОВ</span><h3 style="margin-top:10px">Каркасный дом под ключ</h3><div style="font-size:22px;font-weight:800;color:#1C1917;margin:10px 0">по договорённости</div><p style="font-size:13px;color:#57534E;margin-bottom:18px">Проектирование и возведение тёплых каркасных домов для круглогодичного проживания в Марий Эл.</p></div><button type="button" onclick="opM(this)" data-t="Каркасный дом под ключ" class="btn b-out" style="width:100%">Узнать стоимость</button></div>
+<div class="card dk"><div><span style="background:#C25934;color:#fff;font-size:11px;font-weight:800;padding:4px 10px;border-radius:99px">ПОПУЛЯРНОЕ</span><h3 style="margin-top:10px">Ремонт под ключ</h3><div style="font-size:22px;font-weight:800;color:#C25934;margin:10px 0">по договорённости</div><p style="font-size:13px;color:#D6D3D1;margin-bottom:18px">Полный цикл работ в новостройке или вторичке: от черновой отделки и инженерии до финишного декора.</p></div><button type="button" onclick="opM(this)" data-t="Ремонт под ключ" class="btn b-brand" style="width:100%">Рассчитать ремонт</button></div>
+<div class="card"><div><span style="background:#F3F1EC;color:#57534E;font-size:11px;font-weight:800;padding:4px 10px;border-radius:99px">ОПТИМАЛЬНЫЙ БЮДЖЕТ</span><h3 style="margin-top:10px">Типовой ремонт</h3><div style="font-size:22px;font-weight:800;color:#1C1917;margin:10px 0">по договорённости</div><p style="font-size:13px;color:#57534E;margin-bottom:18px">Быстрое и качественное обновление квартиры по проверенным стандартам с фиксированной сметой.</p></div><button type="button" onclick="opM(this)" data-t="Типовой ремонт" class="btn b-out" style="width:100%">Узнать стоимость</button></div>
+<div class="card"><div><span style="background:#FDF4F0;color:#C25934;font-size:11px;font-weight:800;padding:4px 10px;border-radius:99px">ДИЗАЙН-ПРОЕКТ</span><h3 style="margin-top:10px">Разработка дизайн-проекта</h3><div style="font-size:22px;font-weight:800;color:#C25934;margin:10px 0">от 400 ₽ / м²</div><p style="font-size:13px;color:#57534E;margin-bottom:18px">Планировочные решения, 3D-визуализация интерьера и рабочие чертежи для строителей.</p></div><button type="button" onclick="opM(this)" data-t="Разработка дизайн-проекта (от 400 ₽/м²)" class="btn b-out" style="width:100%">Заказать проект</button></div>
+<div class="card"><div><span style="background:#F3F1EC;color:#57534E;font-size:11px;font-weight:800;padding:4px 10px;border-radius:99px">ДЛЯ БИЗНЕСА</span><h3 style="margin-top:10px">Коммерческие помещения</h3><div style="font-size:22px;font-weight:800;color:#C25934;margin:10px 0">от 5 000 ₽ / м²</div><p style="font-size:13px;color:#57534E;margin-bottom:18px">Ремонт офисов, магазинов, салонов красоты и кафе в Йошкар-Оле с соблюдением сроков запуска.</p></div><button type="button" onclick="opM(this)" data-t="Ремонт коммерческих помещений (от 5 000 ₽/м²)" class="btn b-out" style="width:100%">Обсудить объект</button></div>
+<div class="card" style="border:2px solid #C25934;background:#FDF4F0"><div><span style="background:#C25934;color:#fff;font-size:11px;font-weight:800;padding:4px 10px;border-radius:99px">СПЕЦПРЕДЛОЖЕНИЕ</span><h3 style="margin-top:10px">Подробная смета</h3><div style="font-size:24px;font-weight:800;color:#C25934;margin:10px 0">1 ₽ <span style="font-size:15px;color:#A8A29E;text-decoration:line-through;font-weight:600">3 000 ₽</span></div><p style="font-size:13px;color:#57534E;margin-bottom:18px">Выезд инженера на объект в Йошкар-Оле, замер и составление детальной сметы работ и материалов.</p></div><button type="button" onclick="opM(this)" data-t="Подробная смета за 1 ₽ (вместо 3 000 ₽)" class="btn b-brand" style="width:100%">Заказать смету за 1 ₽</button></div>
+</div>
+</div></section>
+
+<section style="background:#1C1917;color:#fff;padding:70px 0"><div class="c" style="display:grid;grid-template-columns:1fr 1.2fr;gap:36px;align-items:center">
+<div>
+<span style="color:#C25934;font-weight:800;font-size:12px;text-transform:uppercase">Видеообзор объектов</span>
+<h2 style="font-size:32px;margin:10px 0 14px">Посмотрите, как выглядят наши ремонты вживую</h2>
+<p style="color:#A8A29E;font-size:15px;margin-bottom:22px">Показываем реальное качество отделки, стыки плитки, электрику и реализованные проекты студии «КВАРТИРА 17» в Йошкар-Оле без фильтров.</p>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><button type="button" onclick="opM(this)" data-t="Записаться на просмотр объекта в Йошкар-Оле" class="btn b-brand">Посмотреть объект вживую</button><a href="https://vk.ru/kwartira17" target="_blank" rel="noopener" class="btn" style="background:#292524;color:#fff;border:1px solid #44403C">Больше видео в ВК ↗</a></div>
+</div>
+<div style="border-radius:20px;overflow:hidden;background:#292524;border:1px solid #44403C;box-shadow:0 20px 40px rgba(0,0,0,.3)">
+<video src="video.mp4" poster="hero.jpg" controls playsinline style="width:100%;max-height:420px;display:block;background:#000"></video>
+</div>
+</div></section>
+
+<section id="port" class="w"><div class="c">
+<div style="display:flex;justify-content:space-between;align-items:flex-end;flex-wrap:wrap;gap:16px;margin-bottom:24px">
+<div>
+<span style="color:#C25934;font-weight:800;font-size:12px">ПРИМЕРЫ РАБОТ В ЙОШКАР-ОЛЕ</span>
+<h2 style="margin-bottom:4px">Реализованные объекты студии</h2>
+<p style="color:#57534E;font-size:14px">Нажмите на любой объект, чтобы открыть фото крупнее и посмотреть детали.</p>
+</div>
+<div style="display:flex;gap:8px;flex-wrap:wrap" id="galTabs">
+<button type="button" onclick="fltGal('all',this)" class="btn b-brand" style="padding:9px 16px;font-size:13px">Все объекты</button>
+<button type="button" onclick="fltGal('flat',this)" class="btn b-out" style="padding:9px 16px;font-size:13px">Квартиры</button>
+<button type="button" onclick="fltGal('house',this)" class="btn b-out" style="padding:9px 16px;font-size:13px">Дома и коттеджи</button>
+</div>
+</div>
+<div class="g3" id="galGrid">
+<div class="card gal-item" data-cat="flat" onclick="opP(0)" style="cursor:pointer;padding:0;overflow:hidden"><div style="height:220px;background:#fff;position:relative;border-bottom:1px solid #E5E1D8"><img src="p1.jpg" onerror="this.style.display='none'" style="width:100%;height:100%;object-fit:contain"></div><div style="padding:20px"><span style="font-size:11px;font-weight:700;color:#C25934;text-transform:uppercase">Квартира • ул. Лермонтова</span><h3 style="font-size:17px;margin:4px 0">Ремонт 3-комнатной квартиры</h3><div style="font-size:13px;color:#57534E;margin-bottom:8px">78 м² • Срок 52 дня</div><strong style="color:#1C1917">Под ключ по договору</strong></div></div>
+<div class="card gal-item" data-cat="flat" onclick="opP(1)" style="cursor:pointer;padding:0;overflow:hidden"><div style="height:220px;background:#fff;position:relative;border-bottom:1px solid #E5E1D8"><img src="p2.jpg" onerror="this.style.display='none'" style="width:100%;height:100%;object-fit:contain"></div><div style="padding:20px"><span style="font-size:11px;font-weight:700;color:#C25934;text-transform:uppercase">Квартира • ул. Фестивальная</span><h3 style="font-size:17px;margin:4px 0">Ремонт 4-комнатной квартиры</h3><div style="font-size:13px;color:#57534E;margin-bottom:8px">96 м² • Срок 64 дня</div><strong style="color:#1C1917">Дизайнерский ремонт</strong></div></div>
+<div class="card gal-item" data-cat="house" onclick="opP(2)" style="cursor:pointer;padding:0;overflow:hidden"><div style="height:220px;background:#292524;position:relative;border-bottom:1px solid #E5E1D8"><img src="p3.jpg" onerror="this.style.display='none'" style="width:100%;height:100%;object-fit:contain;background:#fff"></div><div style="padding:20px"><span style="font-size:11px;font-weight:700;color:#C25934;text-transform:uppercase">Частный дом • Медведево</span><h3 style="font-size:17px;margin:4px 0">Каркасный дом под ключ</h3><div style="font-size:13px;color:#57534E;margin-bottom:8px">140 м² • Срок 75 дней</div><strong style="color:#1C1917">Строительство и отделка</strong></div></div>
+</div>
+</div></section>
+
+<section id="cont"><div class="c"><div class="card" style="display:grid;grid-template-columns:1fr 1fr;gap:30px">
+<div><h2>Студия «КВАРТИРА 17»</h2><p style="color:#57534E;margin:10px 0 20px">г. Йошкар-Ола, ул. Рябинина, 15 • Пн–Сб: 09:00 – 19:00</p><div style="display:flex;gap:10px"><button type="button" onclick="opM(this)" data-t="Написать в WhatsApp" class="btn" style="background:#25D366;color:#fff">WhatsApp</button><button type="button" onclick="opM(this)" data-t="Написать в Telegram" class="btn" style="background:#229ED9;color:#fff">Telegram</button><a href="https://vk.ru/kwartira17" target="_blank" rel="noopener" class="btn" style="background:#0077FF;color:#fff">Группа ВКонтакте</a></div></div>
+<form onsubmit="sf(event,0)"><input type="text" required placeholder="Ваше имя" class="inp-l"><input type="tel" required placeholder="+7 (___) ___-__-__" class="inp-l"><button type="submit" class="btn b-dark" style="width:100%">Записаться на замер</button></form>
+</div></div></section>
+
+<div id="md" class="modal" onclick="if(event.target===this)clM()"><div class="mbox" style="overflow:hidden"><button type="button" onclick="clM()" style="position:absolute;top:12px;right:14px;background:#fff;width:32px;height:32px;border-radius:50%;font-size:16px;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.2)">✕</button><img id="mimg" style="width:100%;height:210px;object-fit:contain;background:#fff;border-radius:12px;margin-bottom:14px;display:none"><h3 id="mt" style="margin-bottom:6px">Заявка</h3><p id="mp" style="font-size:13px;color:#57534E;margin-bottom:16px">Инженер свяжется с вами в течение 15 минут.</p><form onsubmit="sf(event,1)"><input type="text" required placeholder="Ваше имя" class="inp-l"><input type="tel" required placeholder="+7 (___) ___-__-__" class="inp-l"><button type="submit" class="btn b-brand" style="width:100%">Рассчитать такой же ремонт</button></form></div></div>
+<div id="ts" class="toast">✅ Заявка отправлена! Мы скоро свяжемся с вами.</div>
+
+<script>
+var pm=1,pt="flat",rr=11000;
+function sp(b){document.querySelectorAll("#pg .ch").forEach(function(x){x.classList.remove("act")});b.classList.add("act");pm=parseFloat(b.dataset.m);pt=b.dataset.t;clc()}
+function sr(b){document.querySelectorAll("#rg .ch").forEach(function(x){x.classList.remove("act")});b.classList.add("act");rr=parseInt(b.dataset.r);clc()}
+function clc(){var a=parseInt(document.getElementById("ar").value),d=document.getElementById("ds").checked;document.getElementById("av").innerText=a;var rate=(pt==="comm")?5000:rr;var s=Math.round(a*rate*pm)+(d?a*400:0);document.getElementById("tp").innerText=s.toLocaleString("ru-RU")+" ₽";document.getElementById("ed").innerText="~ "+Math.max(15,Math.round(a*.75))+" дней"}
+var objs=[
+{t:"Трёхкомнатная квартира на ул. Лермонтова",d:"Площадь 54 м² • Срок 38 дней • Бюджет 594 000 ₽. Выполнена разводка электрики, стяжка пола, покраска стен и укладка керамогранита.",i:"p1.jpg"},
+{t:"Четырёхкомнатная квартира на ул. Фестивальная",d:"Площадь 82 м² • Срок 55 дней • Бюджет 1 150 000 ₽. Дизайнерский ремонт с теневыми профилями, скрытыми дверьми и двумя санузлами.",i:"p2.jpg"},
+{t:"Коттедж в пгт. Медведево",d:"Площадь 140 м² • Срок 75 дней • Бюджет 1 540 000 ₽. Комплексная отделка загородного дома, тёплые полы, котельная и кухня-гостиная.",i:"p3.jpg"}
+];
+function opP(n){var o=objs[n];document.getElementById("mt").innerText=o.t;document.getElementById("mp").innerText=o.d;var im=document.getElementById("mimg");im.src=o.i;im.style.display="block";document.getElementById("md").classList.add("open")}
+function opM(el){document.getElementById("mt").innerText=el.getAttribute("data-t");document.getElementById("mp").innerText="Оставьте контакты — инженер свяжется с вами в течение 15 минут.";document.getElementById("mimg").style.display="none";document.getElementById("md").classList.add("open")}
+function fltGal(cat,btn){document.querySelectorAll("#galTabs button").forEach(function(b){b.className="btn b-out"});btn.className="btn b-brand";document.querySelectorAll(".gal-item").forEach(function(el){el.style.display=(cat==="all"||el.dataset.cat===cat)?"flex":"none"})} function clM(){document.getElementById("md").classList.remove("open")}
+function sf(e,c){e.preventDefault();e.target.reset();if(c)clM();var t=document.getElementById("ts");t.classList.add("show");setTimeout(function(){t.classList.remove("show")},4000)}
+clc();
+</script>
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
