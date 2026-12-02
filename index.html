@@ -149,9 +149,28 @@ html,body{overflow-x:hidden;max-width:100%}
 </div>
 </div></section>
 
-<section id="cont"><div class="c"><div class="card" style="display:grid;grid-template-columns:1fr 1fr;gap:30px">
-<div><h2>Студия «КВАРТИРА 17»</h2><p style="color:#57534E;margin:10px 0 20px">г. Йошкар-Ола, ул. Рябинина, 15 • Пн–Сб: 09:00 – 19:00</p><div style="display:flex;gap:10px"><button type="button" onclick="opM(this)" data-t="Написать в WhatsApp" class="btn" style="background:#25D366;color:#fff">WhatsApp</button><button type="button" onclick="opM(this)" data-t="Написать в Telegram" class="btn" style="background:#229ED9;color:#fff">Telegram</button><a href="https://vk.ru/kwartira17" target="_blank" rel="noopener" class="btn" style="background:#0077FF;color:#fff">Группа ВКонтакте</a></div></div>
-<form onsubmit="sf(event,0)"><input type="text" required placeholder="Ваше имя" class="inp-l"><input type="tel" required placeholder="+7 (___) ___-__-__" class="inp-l"><button type="submit" class="btn b-dark" style="width:100%">Записаться на замер</button></form>
+<section id="cont"><div class="c"><div class="card" style="display:grid;grid-template-columns:1fr 1fr;gap:30px;align-items:start">
+<div>
+<span style="color:#C25934;font-weight:800;font-size:12px">КОНТАКТЫ</span>
+<h2 style="margin-top:6px">Студия «КВАРТИРА 17»</h2>
+<p style="color:#57534E;margin:10px 0 14px">📍 г. Йошкар-Ола, ул. Рябинина, 15, 2 этаж<br>🕒 Ежедневно / Пн–Сб: 09:00 – 20:00</p>
+<div style="display:flex;flex-direction:column;gap:6px;margin-bottom:20px">
+<a href="tel:+79648604449" style="font-size:20px;font-weight:800;color:#1C1917">📞 8-964-860-44-49</a>
+<a href="tel:+78362504449" style="font-size:18px;font-weight:700;color:#57534E">☎️ 50-44-49 <span style="font-size:12px;font-weight:500">(городской, Йошкар-Ола)</span></a>
+</div>
+<div style="display:flex;gap:10px;flex-wrap:wrap">
+<a href="https://wa.me" target="_blank" rel="noopener" class="btn" style="background:#25D366;color:#fff">Написать в WhatsApp</a>
+<a href="https://vk.ru" target="_blank" rel="noopener" class="btn" style="background:#0077FF;color:#fff">Группа ВКонтакте</a>
+</div>
+</div>
+<div style="background:#FAF9F6;padding:22px;border-radius:16px;border:1px solid #E5E1D8">
+<h3 style="margin-bottom:12px;font-size:18px">Записаться на бесплатный замер</h3>
+<form onsubmit="sf(event,0)">
+<input type="text" required placeholder="Ваше имя" class="inp-l">
+<input type="tel" required placeholder="+7 (___) ___-__-__" class="inp-l">
+<button type="submit" class="btn b-dark" style="width:100%">Записаться на замер</button>
+</form>
+</div>
 </div></div></section>
 
 <div id="md" class="modal" onclick="if(event.target===this)clM()"><div class="mbox" style="overflow:hidden"><button type="button" onclick="clM()" style="position:absolute;top:12px;right:14px;background:#fff;width:32px;height:32px;border-radius:50%;font-size:16px;font-weight:700;box-shadow:0 2px 6px rgba(0,0,0,.2)">✕</button><img id="mimg" style="width:100%;height:210px;object-fit:contain;background:#fff;border-radius:12px;margin-bottom:14px;display:none"><h3 id="mt" style="margin-bottom:6px">Заявка</h3><p id="mp" style="font-size:13px;color:#57534E;margin-bottom:16px">Инженер свяжется с вами в течение 15 минут.</p><form onsubmit="sf(event,1)"><input type="text" required placeholder="Ваше имя" class="inp-l"><input type="tel" required placeholder="+7 (___) ___-__-__" class="inp-l"><button type="submit" class="btn b-brand" style="width:100%">Рассчитать такой же ремонт</button></form></div></div>
@@ -175,6 +194,7 @@ clc();
 </script>
 </body>
 </html>
+
 
 
 
